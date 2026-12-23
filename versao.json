@@ -1,13 +1,13 @@
 {
- "versao": "1.1.2",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.2.zip",
- "tamanho": 85480684,
- "baixar": 41511824,
- "sha256": "d9694442c856c966f3a51ed812361215c9c23752957daaac8db05669f6da32bc",
+ "versao": "1.2.0",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.0.zip",
+ "tamanho": 88854732,
+ "baixar": 43150689,
+ "sha256": "2c080c8f6cf23a355b603ae9ed550a45ca270f2bd83fdff7e27e56ee73d42672",
  "notas": [
-  "Modo Realista no multiplayer: quem cria a sala escolhe",
-  "20 karts e 20 motores reais novos, do Rotax Micro ao Superkart 250",
-  "Garagem nova, separada por categoria",
-  "Corrida online: parada nos boxes de 8 segundos e lista de quem quebrou"
+  "Mistura de combustível: gasolina, Podium, V-Power, etanol, metanol e nitrometano",
+  "Óxido nitroso: segure N",
+  "Som próprio para cada um dos 30 motores, calculado do escape, admissão e câmbio",
+  "Cada motor com seu modelo 3D, e quadros e carenagens por fabricante"
  ]
 }
