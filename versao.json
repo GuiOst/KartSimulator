@@ -1,12 +1,13 @@
 {
- "versao": "1.1.1",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.1.zip",
- "tamanho": 85429116,
- "baixar": 41500952,
- "sha256": "c709d526413380cd79990e8e546d2c47e7e6a6c8aea2ce062ed974f122e0b99d",
+ "versao": "1.1.2",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.2.zip",
+ "tamanho": 85480684,
+ "baixar": 41511824,
+ "sha256": "d9694442c856c966f3a51ed812361215c9c23752957daaac8db05669f6da32bc",
  "notas": [
-  "Araraquara+ refeita: a pista real inteira ampliada para 3,2 km",
-  "A pista da sala online pode ser escolhida antes de criar",
-  "A sala não cai mais quando a pista é trocada num PC lento"
+  "Modo Realista no multiplayer: quem cria a sala escolhe",
+  "20 karts e 20 motores reais novos, do Rotax Micro ao Superkart 250",
+  "Garagem nova, separada por categoria",
+  "Corrida online: parada nos boxes de 8 segundos e lista de quem quebrou"
  ]
 }
