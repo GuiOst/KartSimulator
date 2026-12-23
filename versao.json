@@ -1,13 +1,12 @@
 {
- "versao": "1.1.0",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.0.zip",
- "tamanho": 86223924,
- "baixar": 41574490,
- "sha256": "d21345276f43643bc6d22cf3fc6a316200558a51b64fd89b730b8e5d4b1b27d1",
+ "versao": "1.1.1",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.1.zip",
+ "tamanho": 85429116,
+ "baixar": 41500952,
+ "sha256": "c709d526413380cd79990e8e546d2c47e7e6a6c8aea2ce062ed974f122e0b99d",
  "notas": [
-  "Pista nova Araraquara+ de 3,1 km, com retas de 900 m e 400 m",
-  "Reta de teste sem fim, com 0-100, 0-200, 1/4 de milha e máxima",
-  "Zebras mais baixas, e batida na barreira não joga mais o kart para cima",
-  "O jogo se atualiza sozinho pelo GitHub"
+  "Araraquara+ refeita: a pista real inteira ampliada para 3,2 km",
+  "A pista da sala online pode ser escolhida antes de criar",
+  "A sala não cai mais quando a pista é trocada num PC lento"
  ]
 }
