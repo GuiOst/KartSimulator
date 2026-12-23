@@ -1,0 +1,13 @@
+{
+ "versao": "1.1.0",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.1.0.zip",
+ "tamanho": 86223924,
+ "baixar": 41574490,
+ "sha256": "d21345276f43643bc6d22cf3fc6a316200558a51b64fd89b730b8e5d4b1b27d1",
+ "notas": [
+  "Pista nova Araraquara+ de 3,1 km, com retas de 900 m e 400 m",
+  "Reta de teste sem fim, com 0-100, 0-200, 1/4 de milha e máxima",
+  "Zebras mais baixas, e batida na barreira não joga mais o kart para cima",
+  "O jogo se atualiza sozinho pelo GitHub"
+ ]
+}
