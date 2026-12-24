@@ -1,15 +1,10 @@
 {
- "versao": "1.2.1",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.1.zip",
- "tamanho": 88867116,
- "baixar": 43154238,
- "sha256": "b69606b9c42cccd97ef15898f2836d9edabaf3a08d738bde7e2fc9a7ce5f8877",
+ "versao": "1.2.2",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.2.zip",
+ "tamanho": 88867980,
+ "baixar": 43154605,
+ "sha256": "2fd7db9f7d629bc127e7154eee32ebfa66f37f6c9da97b531b5d26bed9f377b1",
  "notas": [
-  "Volante vira mais acelerando e o freio não alivia mais ao virar",
-  "Largada: escolha a vaga de cada piloto no grid, a qualquer hora (Enter)",
-  "Adversários de IA também nas salas online",
-  "Nível Impossível e níveis bem separados",
-  "Corrigido: uma IA nascia dentro do seu kart",
-  "Confirmação antes de sair do jogo"
+  "Personalizar: nova opção Araraquara, com o acerto de um piloto do kartódromo"
  ]
 }
