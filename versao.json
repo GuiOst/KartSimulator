@@ -1,17 +1,22 @@
 {
  "android": {
-  "versao": "1.2.5",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.5.apk",
-  "tamanho": 52056272,
-  "sha256": "9902d31eb54aecc19a6a3d91e89b34fc1d20afd97aa798a27f391e7bc19bc6eb"
+  "versao": "1.2.6",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.6.apk",
+  "tamanho": 52056398,
+  "sha256": "065b0f16e7e47aa0b8b21860f01260b548b06e5a4dd9ab0dc3c58c638718cbd9",
+  "motor": 1,
+  "pacote": {
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.6.pck",
+   "tamanho": 13623055,
+   "sha256": "ae96be49c56366f08eefdf167daf14131e8cb518a2476e53c8d702c2d9de55ca"
+  }
  },
- "versao": "1.2.5",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.5.zip",
- "tamanho": 88889572,
- "baixar": 43160631,
- "sha256": "e4810bd1d187a3351fe93721ecaf67b9d169b38eb9e6f0f689fea68e9ca5f1dc",
+ "versao": "1.2.6",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.6.zip",
+ "tamanho": 88893260,
+ "baixar": 43162039,
+ "sha256": "c12ea5296add0168d2fd513051bf81a34184e7ed0329d7b2b1058b6c52567ce5",
  "notas": [
-  "Celular: baixa a versão nova sozinho e abre a instalação",
-  "Reta: Trilho de arrancada, o kart fica preso na faixa e só anda reto"
+  "Celular: atualiza direto dentro do jogo, sem reinstalar"
  ]
 }
