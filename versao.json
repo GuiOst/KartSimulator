@@ -1,10 +1,13 @@
 {
- "versao": "1.2.2",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.2.zip",
- "tamanho": 88867980,
- "baixar": 43154605,
- "sha256": "2fd7db9f7d629bc127e7154eee32ebfa66f37f6c9da97b531b5d26bed9f377b1",
+ "versao": "1.2.3",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.3.zip",
+ "tamanho": 88869132,
+ "baixar": 43155060,
+ "sha256": "4c31a4a396df2573da3501afa6cc138964fa1c432d26b1b8cb27ce5a2b3e7661",
  "notas": [
-  "Personalizar: nova opção Araraquara, com o acerto de um piloto do kartódromo"
+  "Realista corrigido: o motor esquenta aos poucos e fica entre 52 e 86 graus na pista",
+  "Pneu traseiro não pula mais para 300 graus e segura bem mais; sai dos boxes já morno",
+  "No teclado e no controle, o acelerador alivia quando a traseira patina no Realista",
+  "Virar tudo parado e acelerar não prende mais o kart"
  ]
 }
