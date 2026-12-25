@@ -1,24 +1,22 @@
 {
  "android": {
-  "versao": "1.3.3",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.3.apk",
-  "tamanho": 57043793,
-  "sha256": "c1a27038a34829ae446e9b4931e0fab4e8256550527ef88873729b1aef9150d7",
+  "versao": "1.3.4",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.4.apk",
+  "tamanho": 57051985,
+  "sha256": "272bb5ae4a9783915fd2c6570639946028cf7279958aa5b418f6bc446a95d424",
   "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.3.pck",
-   "tamanho": 19573851,
-   "sha256": "ab79162202ae89d1d84b8e40ebd9dd724878081dfdbb25c1157762acc8d8749f"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.4.pck",
+   "tamanho": 19606651,
+   "sha256": "60ec438a13bf57bf93552f282d28a1e7dfd8740f73ba2335282cc3a6ce15bfec"
   }
  },
- "versao": "1.3.3",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.3.zip",
- "tamanho": 94847636,
- "baixar": 48112030,
- "sha256": "62f8ab1b9e89e16796d7b6ab2f2d7847ca81f2bd3b764c77c2e34bbb9ed43732",
+ "versao": "1.3.4",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.4.zip",
+ "tamanho": 94880436,
+ "baixar": 48120171,
+ "sha256": "dda9ee51639b4fe0cd44af94e81ea5bfe74021d7bc31f3211a75016cd9023455",
  "notas": [
-  "Parilla refeito: sem som de trator na saída e sem chiado de vento",
-  "RD 135 mais limpo em giro baixo",
-  "Som de vento desligado (dá para ligar em Opções)"
+  "Melhorias na sala do multiplayer"
  ]
 }
