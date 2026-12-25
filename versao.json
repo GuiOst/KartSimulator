@@ -1,23 +1,23 @@
 {
  "android": {
-  "versao": "1.3.1",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.1.apk",
-  "tamanho": 52064590,
-  "sha256": "81434393c07ba8b5a84a7feadc2d025909fa1d9123dd496e7ec0e2082c74ff70",
+  "versao": "1.3.2",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.2.apk",
+  "tamanho": 56457981,
+  "sha256": "e726533259e38e58305b966fd5dbb62922374af201a6cac1cfcd4c17ee439d8f",
   "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.1.pck",
-   "tamanho": 13628207,
-   "sha256": "84a1d3fbee860fd653dc756eb000de43336a5c7d849347af7095480387e401d6"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.2.pck",
+   "tamanho": 19193331,
+   "sha256": "91350f2130f2565d8466a722ed0aec4bd8b593b3bf4a55d5582dc2f5cd09f0b1"
   }
  },
- "versao": "1.3.1",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.1.zip",
- "tamanho": 88900972,
- "baixar": 43164234,
- "sha256": "317e18357150a1bd5b301600f404080b275314f79140b869bf34b0747a107c04",
+ "versao": "1.3.2",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.2.zip",
+ "tamanho": 94466092,
+ "baixar": 47540786,
+ "sha256": "02c3d8abbf371c33b087cc1bdf1f881f41ab6e2710ef7bf387d9dde089136c7f",
  "notas": [
-  "Sem barulho de ventoinha em nenhum kart",
-  "RD 135 mais grosso em giro baixo e médio"
+  "RD 135 com som de gravação real",
+  "Parilla MY10 e Parilla 100 a ar com som de gravação real"
  ]
 }

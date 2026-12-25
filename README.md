@@ -4,15 +4,15 @@ Simulador de kart para Windows e Android, com o Kartódromo de Araraquara, a Ara
 
 ## Baixar
 
-**[Baixar o KartSimulator 1.3.1](https://github.com/GuiOst/KartSimulator/raw/main/KartSimulator-1.3.1.zip)**
+**[Baixar o KartSimulator 1.3.2](https://github.com/GuiOst/KartSimulator/raw/main/KartSimulator-1.3.2.zip)**
 
-**[Baixar para Android (1.3.1)](https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.1.apk)** — toque no arquivo baixado e permita instalar de fonte desconhecida.
+**[Baixar para Android (1.3.2)](https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.2.apk)** — toque no arquivo baixado e permita instalar de fonte desconhecida.
 
 Abra o zip e tire o `KartSimulator.exe` de dentro (por exemplo, para Downloads). Não precisa instalar. Se o Windows avisar que o app é desconhecido, clique em *Mais informações* e depois em *Executar assim mesmo*.
 
 O jogo procura versão nova ao abrir e se atualiza sozinho. Dá para desligar em Ajustes.
 
-## Novidades da 1.3.1
+## Novidades da 1.3.2
 
-- Sem barulho de ventoinha em nenhum kart
-- RD 135 mais grosso em giro baixo e médio
+- RD 135 com som de gravação real
+- Parilla MY10 e Parilla 100 a ar com som de gravação real
