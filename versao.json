@@ -1,23 +1,23 @@
 {
  "android": {
-  "versao": "1.2.7",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.7.apk",
-  "tamanho": 52056398,
-  "sha256": "8d6537c2bcbfbd48bd09a0ed8069eced1ac8f463c88c0f669d748d7c58e25e6c",
-  "motor": 2,
+  "versao": "1.2.8",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.apk",
+  "tamanho": 52060494,
+  "sha256": "ec3e7f4fc9cf59658bbdbbce388db0797ef6a3b8b986de2887bbe2342996ff6e",
+  "motor": 3,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.7.pck",
-   "tamanho": 13625103,
-   "sha256": "b4b4b0c89c7381fa7f8b2bdf572bd9595667e1c108b55409d5821bdc65a17bf1"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.pck",
+   "tamanho": 13627791,
+   "sha256": "d767db762a166507ebf8f6a8097206a93c7ed87609e1b437d95b0a2028be7092"
   }
  },
- "versao": "1.2.7",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.7.zip",
- "tamanho": 88895308,
- "baixar": 43163027,
- "sha256": "5f73e04956248b3f3ca678aafcd153d9f188479f3014dc99761e8dbfed83e8a5",
+ "versao": "1.2.8",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.zip",
+ "tamanho": 88900044,
+ "baixar": 43163941,
+ "sha256": "ed92c08266081b2a9442837401815eb7987d0b13fecf487927d79d31010fe386",
  "notas": [
-  "Largada lançada: você sai na vaga que escolheu, sem nascer dentro de outro kart",
-  "Celular: esta versão muda a física, então o Android pede um toque em Atualizar"
+  "Largada em movimento: duas filas, kart travado até o sinal apagar. Sozinho, contra IA e na sala online",
+  "Acerto Araraquara: aceleração em 100%"
  ]
 }
