@@ -1,22 +1,23 @@
 {
  "android": {
-  "versao": "1.2.9",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.apk",
+  "versao": "1.3.0",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.0.apk",
   "tamanho": 52064590,
-  "sha256": "2b6403efd0da134aa738702834d5fc6e7ae29e0ed42101cc3569bfe443bb678f",
+  "sha256": "e654955abfe7dbe1cc19f1fa24231a84d282ba4a0567fb36cffd55753b231b8a",
   "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.pck",
-   "tamanho": 13627887,
-   "sha256": "24e8c9f17854f995f0ef25336785621cd6aff5c59cc92f12df8b40c97015faeb"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.0.pck",
+   "tamanho": 13628207,
+   "sha256": "bdfe40f5398434835581c94677d635e33400f70a226a630c5653d46513482002"
   }
  },
- "versao": "1.2.9",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.zip",
- "tamanho": 88900652,
- "baixar": 43164249,
- "sha256": "94f7b4cb95d8a6b0cf1d5cc63a1d6b5bfbe4ef9539297e1f879d7fea9c9b633b",
+ "versao": "1.3.0",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.0.zip",
+ "tamanho": 88900972,
+ "baixar": 43164236,
+ "sha256": "77ac7355078ece0d5ca246ba461eb3e0013b5bef5774989caabe0fd13eb0f007",
  "notas": [
-  "Som novo no Fortex G7 e G8, TM KZ-R2, Parilla MY10 e RD 135"
+  "Sem barulho de ventoinha em nenhum kart",
+  "RD 135 com som mais grosso"
  ]
 }
