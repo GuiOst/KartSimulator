@@ -1,23 +1,22 @@
 {
  "android": {
-  "versao": "1.2.8",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.apk",
-  "tamanho": 52060494,
-  "sha256": "ec3e7f4fc9cf59658bbdbbce388db0797ef6a3b8b986de2887bbe2342996ff6e",
-  "motor": 3,
+  "versao": "1.2.9",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.apk",
+  "tamanho": 52064590,
+  "sha256": "2b6403efd0da134aa738702834d5fc6e7ae29e0ed42101cc3569bfe443bb678f",
+  "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.pck",
-   "tamanho": 13627791,
-   "sha256": "d767db762a166507ebf8f6a8097206a93c7ed87609e1b437d95b0a2028be7092"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.pck",
+   "tamanho": 13627887,
+   "sha256": "24e8c9f17854f995f0ef25336785621cd6aff5c59cc92f12df8b40c97015faeb"
   }
  },
- "versao": "1.2.8",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.8.zip",
- "tamanho": 88900044,
- "baixar": 43163941,
- "sha256": "ed92c08266081b2a9442837401815eb7987d0b13fecf487927d79d31010fe386",
+ "versao": "1.2.9",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.2.9.zip",
+ "tamanho": 88900652,
+ "baixar": 43164249,
+ "sha256": "94f7b4cb95d8a6b0cf1d5cc63a1d6b5bfbe4ef9539297e1f879d7fea9c9b633b",
  "notas": [
-  "Largada em movimento: duas filas, kart travado até o sinal apagar. Sozinho, contra IA e na sala online",
-  "Acerto Araraquara: aceleração em 100%"
+  "Som novo no Fortex G7 e G8, TM KZ-R2, Parilla MY10 e RD 135"
  ]
 }
