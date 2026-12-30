@@ -1,23 +1,22 @@
 {
  "android": {
-  "versao": "1.3.5",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.5.apk",
-  "tamanho": 57051985,
-  "sha256": "5a722bff21d47b5494ba02c90c3b4049d92dc916e291350611acd7d25f35a908",
+  "versao": "1.3.6",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.6.apk",
+  "tamanho": 57056155,
+  "sha256": "95bb59b62b93a3153c28493e80739d0bb83a580f3a1bf208f701ef2052042486",
   "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.5.pck",
-   "tamanho": 19609787,
-   "sha256": "24a6ff5c00017a635e1627e829b8d7fd7a296f758a2a9212ba9a4110c4bb076e"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.6.pck",
+   "tamanho": 19618299,
+   "sha256": "7b2bc9f3c6ba63d55979e8f67c6e52385c4e3f1d8d22cc872448fcce8708d228"
   }
  },
- "versao": "1.3.5",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.5.zip",
- "tamanho": 94883572,
- "baixar": 48120777,
- "sha256": "b44e9f4fb33bfccef4de372b3cae50ea419a0ef34b0ef7fe44739603c872c877",
+ "versao": "1.3.6",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.6.zip",
+ "tamanho": 94892084,
+ "baixar": 48122730,
+ "sha256": "7e296305d821219f127e8a5f276733f849dc06df1b1c8705ba35e742913ef712",
  "notas": [
-  "Salas: quem estiver com versão antiga agora recebe o motivo certo e o jogo já se atualiza",
-  "Versões próximas podem jogar juntas"
+  "Novo motor: V32"
  ]
 }
