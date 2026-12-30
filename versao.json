@@ -1,22 +1,22 @@
 {
  "android": {
-  "versao": "1.3.7",
-  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.7.apk",
-  "tamanho": 57060251,
-  "sha256": "d120c3604625beabced3ab2407fb26a667db55122e6ffd8ff7619bda62573d26",
+  "versao": "1.3.8",
+  "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.8.apk",
+  "tamanho": 57060326,
+  "sha256": "b12151a8f9f41a737243ea11b076aa01647af3cbbc16cd78ed3a2688543574d5",
   "motor": 4,
   "pacote": {
-   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.7.pck",
-   "tamanho": 19620027,
-   "sha256": "8b667fec9d94f8dd64791178813112ae327e2bee574a6ba472b04709b4d65600"
+   "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.8.pck",
+   "tamanho": 19625115,
+   "sha256": "a26cabcbd83964521ec7b44a249a5b43816d39385ef164cd200f6ffbf2655534"
   }
  },
- "versao": "1.3.7",
- "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.7.zip",
- "tamanho": 94894324,
- "baixar": 48122029,
- "sha256": "1ff21f50312ddee20ede685df00abc866f7cb8b36cb080c48e5e7c0a385cd9c5",
+ "versao": "1.3.8",
+ "arquivo": "https://raw.githubusercontent.com/GuiOst/KartSimulator/main/KartSimulator-1.3.8.zip",
+ "tamanho": 94899412,
+ "baixar": 48123610,
+ "sha256": "ba5444aafd49b0251fd6f2ed65491791179a071b7f6ad79cd4ae11a67d36e9e1",
  "notas": [
-  "Trilho da reta: o kart não sai mais do chão"
+  "Novo motor: V256"
  ]
 }
